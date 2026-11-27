@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="uk">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Агрокалендар — AGRI FUTURE</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+
+    <header class="header">
+        <a href="index.html" class="logo">AGRI <span>FUTURE</span></a>
+
+        <button class="menu-toggle" id="menuToggle" aria-label="Відкрити меню">☰</button>
+
+        <nav class="navigation" id="navigation">
+            <a href="index.html">Головна</a>
+            <a href="crops.html">Рослинництво</a>
+            <a href="technology.html">Агротехнології</a>
+            <a href="machinery.html">Техніка</a>
+            <a href="soil.html">Ґрунти та добрива</a>
+            <a href="calendar.html" class="active">Агрокалендар</a>
+        </nav>
+
+        <button class="theme-toggle" id="themeToggle" aria-label="Змінити тему">☾</button>
+    </header>
+    <main>
+
+        <section class="page-hero" style="
+        background-image: linear-gradient(rgba(5,20,12,0.55), rgba(5,20,12,0.75)),
+        url('https://images.unsplash.com/photo-1499529112087-3cb3b73cec95?w=1800');
+        background-size: cover;
+        background-position: center;
+        padding: 130px 8%;
+        color: white;
+    ">
+            <p>РОБОТИ ВПРОДОВЖ УСЬОГО РОКУ</p>
+            <h1>АГРОКАЛЕНДАР</h1>
+            <p>
+                Планування сезонних робіт, догляд за культурами
+                та організація ефективного господарства.
+            </p>
+        </section>
+
+        <section class="content-section">
+            <h2>Рік у житті аграрія</h2>
+
+            <p>
+                Робота агронома залежить від пори року, погодних умов
+                та особливостей вирощуваних культур. Кожен сезон має
+                свої завдання: від підготовки ґрунту навесні до збирання
+                врожаю восени та планування наступного сезону взимку.
+            </p>
+
+            <div class="cards-grid">
+
+                <div class="info-card">
+                    <h3>🌱 Весна</h3>
+                    <p>
+                        Підготовка ґрунту, посів ярих культур,
+                        внесення добрив та догляд за молодими рослинами.
+                    </p>
+                </div>
+
+                <div class="info-card">
+                    <h3>☀️ Літо</h3>
+                    <p>
+                        Моніторинг посівів, контроль вологості,
+                        захист рослин та підготовка до збирання врожаю.
+                    </p>
+                </div>
+
+                <div class="info-card">
+                    <h3>🍂 Осінь</h3>
+                    <p>
+                        Збирання врожаю, підготовка полів,
+                        посів озимих культур та аналіз результатів сезону.
+                    </p>
+                </div>
+
+                <div class="info-card">
+                    <h3>❄️ Зима</h3>
+                    <p>
+                        Планування наступного сезону, обслуговування
+                        техніки та підготовка насіння й матеріалів.
+                    </p>
+                </div>
+
+            </div>
+        </section>
+
+        <section class="content-section">
+            <h2>Календар польових робіт</h2>
+
+            <div style="overflow-x:auto;">
+                <table class="data-table">
+                    <thead>
+                        <tr>
+                            <th>Місяць</th>
+                            <th>Основні роботи</th>
+                            <th>Сезон</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+                        <tr>
+                            <td>Березень</td>
+                            <td>Підготовка ґрунту, початок весняних робіт</td>
+                            <td>Весна</td>
+                        </tr>
+
+                        <tr>
+                            <td>Квітень</td>
+                            <td>Посів ярих культур</td>
+                            <td>Весна</td>
+                        </tr>
+
+                        <tr>
+                            <td>Травень</td>
+                            <td>Догляд за посівами, контроль бур'янів</td>
+                            <td>Весна</td>
+                        </tr>
+
+                        <tr>
+                            <td>Червень</td>
+                            <td>Моніторинг рослин і стану ґрунту</td>
+                            <td>Літо</td>
+                        </tr>
+
+                        <tr>
+                            <td>Липень</td>
+                            <td>Початок збирання ранніх зернових</td>
+                            <td>Літо</td>
+                        </tr>
+
+                        <tr>
+                            <td>Серпень</td>
+                            <td>Збирання врожаю та підготовка полів</td>
+                            <td>Літо</td>
+                        </tr>
+
+                        <tr>
+                            <td>Вересень</td>
+                            <td>Посів озимих культур</td>
+                            <td>Осінь</td>
+                        </tr>
+
+                        <tr>
+                            <td>Жовтень</td>
+                            <td>Завершення збирання та осінній обробіток</td>
+                            <td>Осінь</td>
+                        </tr>
+
+                        <tr>
+                            <td>Листопад</td>
+                            <td>Підготовка техніки та планування</td>
+                            <td>Осінь</td>
+                        </tr>
+
+                        <tr>
+                            <td>Грудень</td>
+                            <td>Аналіз результатів господарства</td>
+                            <td>Зима</td>
+                        </tr>
+
+                        <tr>
+                            <td>Січень</td>
+                            <td>Планування майбутнього сезону</td>
+                            <td>Зима</td>
+                        </tr>
+
+                        <tr>
+                            <td>Лютий</td>
+                            <td>Підготовка насіння та обладнання</td>
+                            <td>Зима</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <section class="content-section">
+            <h2>Обери місяць</h2>
+
+            <p>Дізнайся, які роботи можуть виконувати аграрії в різні місяці року.</p>
+
+            <select id="month-select" style="
+            padding: 14px;
+            width: 100%;
+            max-width: 350px;
+            border-radius: 8px;
+            margin-top: 20px;
+            font-size: 16px;
+        ">
+                <option value="">Обери місяць</option>
+                <option value="Січень">Січень</option>
+                <option value="Лютий">Лютий</option>
+                <option value="Березень">Березень</option>
+                <option value="Квітень">Квітень</option>
+                <option value="Травень">Травень</option>
+                <option value="Червень">Червень</option>
+                <option value="Липень">Липень</option>
+                <option value="Серпень">Серпень</option>
+                <option value="Вересень">Вересень</option>
+                <option value="Жовтень">Жовтень</option>
+                <option value="Листопад">Листопад</option>
+                <option value="Грудень">Грудень</option>
+            </select>
+
+            <div id="month-result" class="interactive-box" style="margin-top:25px;">
+                <p>Тут з'явиться інформація про обраний місяць.</p>
+            </div>
+        </section>
+
+        <section class="content-section interactive-box">
+            <h2>Перевір свої знання</h2>
+
+            <p>У яку пору року зазвичай сіють озимі зернові культури?</p>
+
+            <div style="display:flex; flex-wrap:wrap; gap:12px; margin-top:20px;">
+                <button onclick="checkCalendar('a')">Навесні</button>
+                <button onclick="checkCalendar('b')">Восени</button>
+                <button onclick="checkCalendar('c')">Взимку</button>
+            </div>
+
+            <p id="calendar-result" style="margin-top:20px; font-weight:700;"></p>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>© 2026 AGRI FUTURE — Майбутнє українського агросектору</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+    <script>
+        const monthTasks = {
+            "Січень": "Планування нового сезону, аналіз минулорічного врожаю та підготовка господарства.",
+            "Лютий": "Перевірка насіння, підготовка обладнання та планування весняних робіт.",
+            "Березень": "Оцінювання стану полів, підготовка ґрунту та початок весняних робіт.",
+            "Квітень": "Посів ярих культур і догляд за озимими посівами.",
+            "Травень": "Контроль бур'янів, моніторинг посівів і догляд за рослинами.",
+            "Червень": "Спостереження за розвитком культур та оцінювання стану ґрунту.",
+            "Липень": "Збирання ранніх зернових культур і підготовка техніки.",
+            "Серпень": "Продовження збирання врожаю та підготовка полів до осінніх робіт.",
+            "Вересень": "Посів озимих культур і підготовка ґрунту.",
+            "Жовтень": "Завершення збирання врожаю та осінній обробіток землі.",
+            "Листопад": "Підготовка техніки до зими та планування майбутніх робіт.",
+            "Грудень": "Аналіз результатів сезону та складання планів на наступний рік."
+        };
+
+        document.getElementById("month-select").addEventListener("change", function () {
+            const month = this.value;
+            const result = document.getElementById("month-result");
+
+            if (month) {
+                result.innerHTML = "<h3>" + month + "</h3><p>" + monthTasks[month] + "</p>";
+            } else {
+                result.innerHTML = "<p>Тут з'явиться інформація про обраний місяць.</p>";
+            }
+        });
+
+        function checkCalendar(answer) {
+            const result = document.getElementById("calendar-result");
+
+            if (answer === "b") {
+                result.textContent = "Правильно! Озимі культури зазвичай висівають восени.";
+                result.style.color = "#8fcf72";
+            } else {
+                result.textContent = "Не зовсім! Спробуй ще раз.";
+                result.style.color = "#e8a05b";
+            }
+        }
+    </script>
+
+</body>
+
+</html>
